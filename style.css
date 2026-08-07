@@ -1,0 +1,12 @@
+#summon{
+    background-color: #e13232;
+    color: white;
+    border: none;
+    padding: 1rem;
+    border-radius: 15px;
+    margin-bottom: 3rem;
+}
+
+.showText{
+    font-size: 2rem;
+}
